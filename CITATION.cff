@@ -4,12 +4,7 @@ title: "ARMAS and ARMAS-MF: fast exact test-path generation for branch coverage"
 authors:
   - family-names: Aripov
     given-names: Masud
-  - family-names: Pulatov
-    given-names: Sharifjon
-  - family-names: Butayev
-    given-names: Tukhtasin
-  - family-names: Jurayev
-    given-names: Muzaffarjon
+    orcid: "https://orcid.org/0000-0002-9554-7847"
 license: MIT
 doi: "10.5281/zenodo.24400668"
 repository-code: "https://github.com/aripovmasud-beep/armas-test-paths"
